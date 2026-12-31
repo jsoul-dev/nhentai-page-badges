@@ -1,7 +1,7 @@
 {
   "name": "nhentai-page-badges",
   "version": "5.0.1",
-  "description": "Adds page-count badges to nHentai gallery cards using passive extraction and cross-tab rate-limit protection.",
+  "description": "Clean page-count badges for nHentai gallery cards — passive, hydration-safe, and rate-limit aware.",
   "author": "jsoul-dev",
   "license": "MIT",
   "repository": {

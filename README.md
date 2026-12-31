@@ -5,7 +5,7 @@
     <img alt="nHentai Page Badges" src="./assets/brand/nhentai-page-badges-horizontal-color.svg" width="380" />
   </picture>
 
-  <p><strong>Adds clean page-count badges (<code>123P</code>) to nHentai gallery cards using zero-overhead passive extraction, Svelte 5 hydration safety, and cross-tab rate-limit protection.</strong></p>
+  <p><strong>Clean page-count badges (<code>123P</code>) for nHentai gallery cards — passive, hydration-safe, and rate-limit aware.</strong></p>
 
   <p>
     <a href="https://sleazyfork.org/en/scripts/614001-nhentai-page-badges"><img alt="Version" src="https://img.shields.io/badge/version-5.0.1-ed2553?style=flat-square" /></a>
