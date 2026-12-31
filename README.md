@@ -1,25 +1,22 @@
-<p align="left">
+<div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/brand/nhentai-page-badges-horizontal-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/brand/nhentai-page-badges-horizontal-color.svg" />
-    <img alt="nHentai Page Badges" src="assets/brand/nhentai-page-badges-horizontal-color.svg" width="320" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/brand/nhentai-page-badges-horizontal-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/brand/nhentai-page-badges-horizontal-color.svg" />
+    <img alt="nHentai Page Badges" src="./assets/brand/nhentai-page-badges-horizontal-color.svg" width="380" />
   </picture>
-</p>
 
-# nHentai Page Badges
+  <p><strong>Adds clean page-count badges (<code>123P</code>) to nHentai gallery cards using zero-overhead passive extraction, Svelte 5 hydration safety, and cross-tab rate-limit protection.</strong></p>
 
-**Adds clean page-count badges (`123P`) to nHentai gallery cards using zero-overhead passive extraction, Svelte 5 hydration safety, and cross-tab rate-limit protection.**
+  <p>
+    <a href="https://sleazyfork.org/en/scripts/614001-nhentai-page-badges"><img alt="Version" src="https://img.shields.io/badge/version-5.0.1-ed2553?style=flat-square" /></a>
+    <a href="https://sleazyfork.org/en/scripts/614001-nhentai-page-badges"><img alt="Sleazy Fork" src="https://img.shields.io/badge/Sleazy%20Fork-recommended-670000?style=flat-square" /></a>
+    <a href="https://jsoul-dev.github.io/nhentai-page-badges/"><img alt="GitHub Pages" src="https://img.shields.io/badge/GitHub%20Pages-direct%20install-2563eb?style=flat-square" /></a>
+    <a href="https://github.com/jsoul-dev/nhentai-page-badges/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/jsoul-dev/nhentai-page-badges/actions/workflows/ci.yml/badge.svg" /></a>
+    <a href="https://github.com/jsoul-dev/nhentai-page-badges/blob/main/LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-10b981?style=flat-square" /></a>
+  </p>
 
-[![Version](https://img.shields.io/badge/version-5.0.0-ed2553?style=flat-square)](https://sleazyfork.org/en/scripts/614001-nhentai-page-badges)
-[![Sleazy Fork](https://img.shields.io/badge/Sleazy%20Fork-recommended-670000?style=flat-square)](https://sleazyfork.org/en/scripts/614001-nhentai-page-badges)
-[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-direct%20install-2563eb?style=flat-square)](https://jsoul-dev.github.io/nhentai-page-badges/)
-[![CI](https://github.com/jsoul-dev/nhentai-page-badges/actions/workflows/ci.yml/badge.svg)](https://github.com/jsoul-dev/nhentai-page-badges/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/license-MIT-10b981?style=flat-square)](LICENSE)
-[![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6?style=flat-square)](https://www.typescriptlang.org/)
-[![Vite + Monkey](https://img.shields.io/badge/built%20with-vite--plugin--monkey-8b5cf6?style=flat-square)](https://github.com/lisonge/vite-plugin-monkey)
-[![Trusted Types Safe](https://img.shields.io/badge/CSP-Trusted%20Types%20Safe-06b6d4?style=flat-square)](#architecture--development)
-
-Built specifically for nHentai's SvelteKit + `/api/v2/` frontend — **zero runtime dependencies**, **zero `innerHTML` usage**, and **`@grant none`** so passive response hooks run directly in the page's own JavaScript realm without triggering extra API traffic.
+  <p><sub>Zero runtime dependencies · Built for nHentai's SvelteKit &amp; <code>/api/v2/</code> frontend · <code>@grant none</code> &amp; Trusted Types CSP safe</sub></p>
+</div>
 
 ---
 
