@@ -18,7 +18,7 @@ Built specifically for nHentai's SvelteKit + `/api/v2/` frontend — **zero runt
 
 1. Install a userscript manager ([Violentmonkey](https://violentmonkey.github.io/) recommended; also compatible with [Tampermonkey](https://www.tampermonkey.net/)).
 2. **[Install nHentai Page Badges on Sleazy Fork](https://sleazyfork.org/en/scripts/614001-nhentai-page-badges)** *(auto-synced via GitHub webhook)* — or install directly from the [GitHub `dist` branch](https://raw.githubusercontent.com/jsoul-dev/nhentai-page-badges/dist/nhentai-page-badges.user.js) / [GitHub Releases](https://github.com/jsoul-dev/nhentai-page-badges/releases).
-3. Open `https://nhentai.net/` — page-count badges appear automatically in the top-right corner of every gallery card.
+3. Open nHentai — page-count badges appear automatically in the top-right corner of every gallery card.
 
 ---
 

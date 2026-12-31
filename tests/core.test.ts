@@ -28,7 +28,7 @@ describe('extractGalleryCounts', () => {
       page: 1,
       results: [
         { id: 512345, media_id: '2999111', title: { english: 'Sample A' }, num_pages: 32 },
-        { id: '512346', thumbnail: 'https://t.nhentai.net/g/2/thumb.jpg', num_pages: '48' },
+        { id: '512346', thumbnail: 'https://cdn.example.test/g/2/thumb.jpg', num_pages: '48' },
       ],
     };
 
@@ -128,16 +128,16 @@ describe('PageCache cross-tab merge', () => {
 describe('RouteCache & URL normalization', () => {
   it('strips hash fragments so anchor changes reuse the same route cache entry', () => {
     assert.equal(
-      normalizeRouteUrl('https://nhentai.net/search/?q=test&page=2#top'),
-      'https://nhentai.net/search/?q=test&page=2',
+      normalizeRouteUrl('https://example.test/search/?q=test&page=2#top'),
+      'https://example.test/search/?q=test&page=2',
     );
 
     const storage = createMemoryStorage();
     const cache = new RouteCache(storage, () => 1_700_000_000_000);
-    cache.markFetched('https://nhentai.net/search/?q=test#section-1');
+    cache.markFetched('https://example.test/search/?q=test#section-1');
 
-    assert.equal(cache.wasRecentlyFetched('https://nhentai.net/search/?q=test#section-2'), true);
-    assert.equal(cache.wasRecentlyFetched('https://nhentai.net/search/?q=other'), false);
+    assert.equal(cache.wasRecentlyFetched('https://example.test/search/?q=test#section-2'), true);
+    assert.equal(cache.wasRecentlyFetched('https://example.test/search/?q=other'), false);
   });
 });
 
@@ -194,19 +194,19 @@ describe('CrossTabRateLimiter & Retry-After', () => {
 
 describe('isTrackedResponseUrl', () => {
   it('matches same-origin gallery API and SvelteKit __data.json URLs while skipping non-gallery endpoints', () => {
-    const origin = 'https://nhentai.net';
-    assert.equal(isTrackedResponseUrl('https://nhentai.net/api/v2/galleries?page=2', origin), true);
+    const origin = 'https://example.test';
+    assert.equal(isTrackedResponseUrl('https://example.test/api/v2/galleries?page=2', origin), true);
     assert.equal(
-      isTrackedResponseUrl('https://nhentai.net/api/v2/galleries/popular', origin),
+      isTrackedResponseUrl('https://example.test/api/v2/galleries/popular', origin),
       true,
     );
     assert.equal(isTrackedResponseUrl('/api/v2/search?query=test', origin), true);
-    assert.equal(isTrackedResponseUrl('https://nhentai.net/tag/english/__data.json', origin), true);
-    assert.equal(isTrackedResponseUrl('https://nhentai.net/api/v2/config', origin), false);
-    assert.equal(isTrackedResponseUrl('https://nhentai.net/api/v2/zones', origin), false);
-    assert.equal(isTrackedResponseUrl('https://nhentai.net/api/v2/notifications', origin), false);
+    assert.equal(isTrackedResponseUrl('https://example.test/tag/english/__data.json', origin), true);
+    assert.equal(isTrackedResponseUrl('https://example.test/api/v2/config', origin), false);
+    assert.equal(isTrackedResponseUrl('https://example.test/api/v2/zones', origin), false);
+    assert.equal(isTrackedResponseUrl('https://example.test/api/v2/notifications', origin), false);
     assert.equal(isTrackedResponseUrl('', origin), false);
     assert.equal(isTrackedResponseUrl('https://evil.example/api/v2/galleries', origin), false);
-    assert.equal(isTrackedResponseUrl('https://nhentai.net/g/123456/', origin), false);
+    assert.equal(isTrackedResponseUrl('https://example.test/g/123456/', origin), false);
   });
 });
