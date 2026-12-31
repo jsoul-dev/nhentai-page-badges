@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>nHentai Page Badges v5.0.1 — Install</title>
+  <link rel="icon" href="./favicon.ico" sizes="48x48" />
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+  <meta name="theme-color" content="#18161F" />
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top, #1f1926 0%, #0e0d12 70%);
+      color: #f4f4f6;
+    }
+    main {
+      width: 100%;
+      max-width: 560px;
+      padding: 32px;
+      border-radius: 16px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      background: rgba(24, 22, 31, 0.88);
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.45);
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      background: rgba(237, 37, 83, 0.16);
+      color: #ff7a98;
+      border: 1px solid rgba(237, 37, 83, 0.38);
+    }
+    .brand-logo {
+      display: block;
+      width: 280px;
+      max-width: 100%;
+      height: auto;
+      margin: 16px 0 14px -6px;
+    }
+    h1 { margin: 12px 0 8px; font-size: 28px; line-height: 1.2; }
+    p { margin: 0 0 20px; color: #b7b5c4; line-height: 1.55; font-size: 15px; }
+    .actions { display: grid; gap: 10px; margin-bottom: 18px; }
+    a.btn {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 13px 16px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 15px;
+      transition: transform 0.12s ease, opacity 0.12s ease;
+    }
+    a.btn:hover { transform: translateY(-1px); opacity: 0.94; }
+    a.primary { background: #ed2553; color: #ffffff; }
+    a.secondary {
+      background: rgba(255, 255, 255, 0.06);
+      color: #f4f4f6;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+    }
+    .hint { font-size: 12px; font-weight: 500; opacity: 0.8; }
+    footer {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      font-size: 13px;
+    }
+    footer a { color: #9ec5ff; text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="badge">v5.0.1 · Auto-Updating</span>
+    <img class="brand-logo" src="./logo.svg" alt="nHentai Page Badges" />
+    <p>Clean page-count badges for nHentai gallery cards — passive, hydration-safe, and rate-limit aware.</p>
+    <div class="actions">
+      <a class="btn primary" href="./install.user.js">
+        <span>Install Directly (GitHub Pages)</span>
+        <span class="hint">Auto-updates via .meta.js</span>
+      </a>
+      <a class="btn secondary" href="https://sleazyfork.org/en/scripts/614001-nhentai-page-badges">
+        <span>Install via Sleazy Fork</span>
+        <span class="hint">Recommended · No login</span>
+      </a>
+      <a class="btn secondary" href="https://greasyfork.org/en/scripts/614001-nhentai-page-badges">
+        <span>Install via Greasy Fork</span>
+        <span class="hint">Requires login for adult scripts</span>
+      </a>
+    </div>
+    <p style="font-size:13px;margin-bottom:16px;">
+      Requires a userscript manager such as <strong>Violentmonkey</strong> (recommended) or <strong>Tampermonkey</strong>. Automatic updates work from every install option above.
+    </p>
+    <footer>
+      <a href="https://github.com/jsoul-dev/nhentai-page-badges">GitHub Repository</a>
+      <a href="https://github.com/jsoul-dev/nhentai-page-badges/releases">Releases</a>
+      <a href="https://github.com/jsoul-dev/nhentai-page-badges/blob/main/CHANGELOG.md">Changelog</a>
+    </footer>
+  </main>
+</body>
+</html>
