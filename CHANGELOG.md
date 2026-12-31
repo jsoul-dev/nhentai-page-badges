@@ -2,6 +2,15 @@
 
 All notable changes to **nHentai Page Badges** are documented in this file.
 
+## [5.0.0] - 2026-12-31
+
+### Added
+- Major modular TypeScript + Vite (`vite-plugin-monkey`) architecture for **nHentai Page Badges** with automated Sleazy Fork / Greasy Fork webhook sync and changelog-driven GitHub Releases.
+- Upgraded SvelteKit hydration gate to wait for `#svelte-announcer` (matching `Tsuk1ko/nhentai-helper`) for zero `hydration_mismatch` warnings when running alongside other userscripts.
+
+### Changed
+- Removed direct external `nhentai.net` URLs from documentation and unit test fixtures (keeping only the required userscript `@match` rule).
+
 ## [4.2.0] - 2026-12-31
 
 ### Added

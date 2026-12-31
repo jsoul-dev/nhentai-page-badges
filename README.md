@@ -2,7 +2,7 @@
 
 **Adds clean page-count badges (`123P`) to nHentai gallery cards using zero-overhead passive extraction, Svelte 5 hydration safety, and cross-tab rate-limit protection.**
 
-[![Version](https://img.shields.io/badge/version-4.2.0-ff4f9a?style=flat-square)](https://sleazyfork.org/en/scripts/614001-nhentai-page-badges)
+[![Version](https://img.shields.io/badge/version-5.0.0-ff4f9a?style=flat-square)](https://sleazyfork.org/en/scripts/614001-nhentai-page-badges)
 [![Sleazy Fork](https://img.shields.io/badge/Sleazy%20Fork-install-670000?style=flat-square)](https://sleazyfork.org/en/scripts/614001-nhentai-page-badges)
 [![CI](https://github.com/jsoul-dev/nhentai-page-badges/actions/workflows/ci.yml/badge.svg)](https://github.com/jsoul-dev/nhentai-page-badges/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-10b981?style=flat-square)](LICENSE)
