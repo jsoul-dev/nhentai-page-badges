@@ -82,6 +82,6 @@ Maintain a clear zone of **1 × `P`-badge height** (`92` units on the `256`-unit
 
 ## 7. Handover & Legal Note
 
-- **Master files**: `assets/brand/` in this repository.
+- **Master files**: `brand/` in this repository.
 - **Verification**: All master SVGs audited via `svg_audit.py` (99–100/100, zero warnings/failures) and visually checked across `16 px`–`1200 px`, reversed dark mode, and software/GitHub mockups.
 - **Trademark notice**: No automated tool can grant trademark clearance. Before commercial registration, run a trademark search and reverse-image search in your target jurisdictions. This mark is designed as an independent companion userscript identifier and intentionally omits nHentai's trademarked wings.

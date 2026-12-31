@@ -9,7 +9,7 @@ const pkg = JSON.parse(readFileSync(resolve(import.meta.dirname, 'package.json')
 };
 
 const iconSvg = readFileSync(
-  resolve(import.meta.dirname, 'assets/brand/variants/nhentai-page-badges-symbol-app-icon.svg'),
+  resolve(import.meta.dirname, 'brand/variants/nhentai-page-badges-symbol-app-icon.svg'),
   'utf8',
 )
   .replace(/<!--[\s\S]*?-->/g, '')

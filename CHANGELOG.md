@@ -6,7 +6,7 @@ All notable changes to **nHentai Page Badges** are documented in this file.
 
 ### Added
 - Added the custom **n + P Badge** brand icon embedded directly as a zero-network `data:image/svg+xml` `@icon` header for Violentmonkey and Tampermonkey.
-- Added dark/light adaptive brand lockups, web icons, and brand guidelines (`assets/brand/`), and wired favicons and header branding into the GitHub Pages install page and README.
+- Added dark/light adaptive brand lockups, web icons, and brand guidelines (`brand/`), and wired favicons and header branding into the GitHub Pages install page and README.
 
 ## [5.0.0] - 2026-12-31
 

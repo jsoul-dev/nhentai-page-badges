@@ -108,10 +108,10 @@ jobs:
           fs.writeFileSync('dist/install.user.js', injectHeaders(userJs), 'utf8');
           fs.writeFileSync('dist/install.meta.js', injectHeaders(metaJs), 'utf8');
           fs.writeFileSync('dist/.nojekyll', '', 'utf8');
-          fs.copyFileSync('assets/brand/web-icons/favicon.ico', 'dist/favicon.ico');
-          fs.copyFileSync('assets/brand/web-icons/favicon.svg', 'dist/favicon.svg');
-          fs.copyFileSync('assets/brand/web-icons/apple-touch-icon.png', 'dist/apple-touch-icon.png');
-          fs.copyFileSync('assets/brand/nhentai-page-badges-horizontal-dark.svg', 'dist/logo.svg');
+          fs.copyFileSync('brand/web-icons/favicon.ico', 'dist/favicon.ico');
+          fs.copyFileSync('brand/web-icons/favicon.svg', 'dist/favicon.svg');
+          fs.copyFileSync('brand/web-icons/apple-touch-icon.png', 'dist/apple-touch-icon.png');
+          fs.copyFileSync('brand/nhentai-page-badges-horizontal-dark.svg', 'dist/logo.svg');
 
           const html = `<!doctype html>
           <html lang="en">
