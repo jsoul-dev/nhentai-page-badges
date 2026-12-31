@@ -3,7 +3,8 @@
 **Adds clean page-count badges (`123P`) to nHentai gallery cards using zero-overhead passive extraction, Svelte 5 hydration safety, and cross-tab rate-limit protection.**
 
 [![Version](https://img.shields.io/badge/version-5.0.0-ff4f9a?style=flat-square)](https://sleazyfork.org/en/scripts/614001-nhentai-page-badges)
-[![Sleazy Fork](https://img.shields.io/badge/Sleazy%20Fork-install-670000?style=flat-square)](https://sleazyfork.org/en/scripts/614001-nhentai-page-badges)
+[![Sleazy Fork](https://img.shields.io/badge/Sleazy%20Fork-recommended-670000?style=flat-square)](https://sleazyfork.org/en/scripts/614001-nhentai-page-badges)
+[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-direct%20install-2563eb?style=flat-square)](https://jsoul-dev.github.io/nhentai-page-badges/)
 [![CI](https://github.com/jsoul-dev/nhentai-page-badges/actions/workflows/ci.yml/badge.svg)](https://github.com/jsoul-dev/nhentai-page-badges/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-10b981?style=flat-square)](LICENSE)
 [![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6?style=flat-square)](https://www.typescriptlang.org/)
@@ -17,8 +18,13 @@ Built specifically for nHentai's SvelteKit + `/api/v2/` frontend — **zero runt
 ## Installation
 
 1. Install a userscript manager ([Violentmonkey](https://violentmonkey.github.io/) recommended; also compatible with [Tampermonkey](https://www.tampermonkey.net/)).
-2. **[Install nHentai Page Badges on Sleazy Fork](https://sleazyfork.org/en/scripts/614001-nhentai-page-badges)** *(auto-synced via GitHub webhook)* — or install directly from the [GitHub `dist` branch](https://raw.githubusercontent.com/jsoul-dev/nhentai-page-badges/dist/nhentai-page-badges.user.js) / [GitHub Releases](https://github.com/jsoul-dev/nhentai-page-badges/releases).
+2. **Recommended — [Install via Sleazy Fork](https://sleazyfork.org/en/scripts/614001-nhentai-page-badges)**: no login required for adult scripts (unlike Greasy Fork), with automatic webhook updates.
 3. Open nHentai — page-count badges appear automatically in the top-right corner of every gallery card.
+
+### Alternative Install Mirrors (all auto-update)
+- **[GitHub Pages (Direct Install)](https://jsoul-dev.github.io/nhentai-page-badges/)** — 1-click install directly from `install.user.js` with lightweight `.meta.js` automatic updates (no third-party site needed).
+- **[Greasy Fork](https://greasyfork.org/en/scripts/614001-nhentai-page-badges)** — identical script and webhook sync; requires a Greasy Fork login with adult content enabled.
+- **[GitHub Releases](https://github.com/jsoul-dev/nhentai-page-badges/releases)** — versioned release archives and changelogs.
 
 ---
 
