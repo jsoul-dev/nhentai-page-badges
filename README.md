@@ -1,8 +1,16 @@
+<p align="left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/brand/nhentai-page-badges-horizontal-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/brand/nhentai-page-badges-horizontal-color.svg" />
+    <img alt="nHentai Page Badges" src="assets/brand/nhentai-page-badges-horizontal-color.svg" width="320" />
+  </picture>
+</p>
+
 # nHentai Page Badges
 
 **Adds clean page-count badges (`123P`) to nHentai gallery cards using zero-overhead passive extraction, Svelte 5 hydration safety, and cross-tab rate-limit protection.**
 
-[![Version](https://img.shields.io/badge/version-5.0.0-ff4f9a?style=flat-square)](https://sleazyfork.org/en/scripts/614001-nhentai-page-badges)
+[![Version](https://img.shields.io/badge/version-5.0.0-ed2553?style=flat-square)](https://sleazyfork.org/en/scripts/614001-nhentai-page-badges)
 [![Sleazy Fork](https://img.shields.io/badge/Sleazy%20Fork-recommended-670000?style=flat-square)](https://sleazyfork.org/en/scripts/614001-nhentai-page-badges)
 [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-direct%20install-2563eb?style=flat-square)](https://jsoul-dev.github.io/nhentai-page-badges/)
 [![CI](https://github.com/jsoul-dev/nhentai-page-badges/actions/workflows/ci.yml/badge.svg)](https://github.com/jsoul-dev/nhentai-page-badges/actions/workflows/ci.yml)

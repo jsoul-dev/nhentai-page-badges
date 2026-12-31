@@ -8,6 +8,16 @@ const pkg = JSON.parse(readFileSync(resolve(import.meta.dirname, 'package.json')
   description: string;
 };
 
+const iconSvg = readFileSync(
+  resolve(import.meta.dirname, 'assets/brand/variants/nhentai-page-badges-symbol-app-icon.svg'),
+  'utf8',
+)
+  .replace(/<!--[\s\S]*?-->/g, '')
+  .replace(/\s+/g, ' ')
+  .replace(/>\s+</g, '><')
+  .trim();
+const userscriptIcon = `data:image/svg+xml;base64,${Buffer.from(iconSvg, 'utf8').toString('base64')}`;
+
 export default defineConfig({
   define: {
     __APP_VERSION__: JSON.stringify(pkg.version),
@@ -33,6 +43,7 @@ export default defineConfig({
       userscript: {
         name: 'nHentai Page Badges',
         namespace: 'https://github.com/jsoul-dev/nhentai-page-badges',
+        icon: userscriptIcon,
         author: 'jsoul-dev',
         license: 'MIT',
         description: pkg.description,

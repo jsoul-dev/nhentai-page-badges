@@ -108,6 +108,10 @@ jobs:
           fs.writeFileSync('dist/install.user.js', injectHeaders(userJs), 'utf8');
           fs.writeFileSync('dist/install.meta.js', injectHeaders(metaJs), 'utf8');
           fs.writeFileSync('dist/.nojekyll', '', 'utf8');
+          fs.copyFileSync('assets/brand/web-icons/favicon.ico', 'dist/favicon.ico');
+          fs.copyFileSync('assets/brand/web-icons/favicon.svg', 'dist/favicon.svg');
+          fs.copyFileSync('assets/brand/web-icons/apple-touch-icon.png', 'dist/apple-touch-icon.png');
+          fs.copyFileSync('assets/brand/variants/nhentai-page-badges-symbol-app-icon.svg', 'dist/icon.svg');
 
           const html = `<!doctype html>
           <html lang="en">
@@ -115,6 +119,10 @@ jobs:
             <meta charset="utf-8" />
             <meta name="viewport" content="width=device-width, initial-scale=1" />
             <title>nHentai Page Badges v${pkg.version} — Install</title>
+            <link rel="icon" href="./favicon.ico" sizes="48x48" />
+            <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+            <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+            <meta name="theme-color" content="#18161F" />
             <style>
               :root { color-scheme: dark; }
               * { box-sizing: border-box; }
@@ -137,17 +145,30 @@ jobs:
                 background: rgba(24, 22, 31, 0.88);
                 box-shadow: 0 20px 60px rgba(0, 0, 0, 0.45);
               }
+              .brand-header {
+                display: flex;
+                align-items: center;
+                gap: 16px;
+                margin-bottom: 12px;
+              }
+              .brand-icon {
+                width: 56px;
+                height: 56px;
+                border-radius: 13px;
+                flex-shrink: 0;
+                box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+              }
               .badge {
                 display: inline-block;
                 padding: 4px 10px;
                 border-radius: 999px;
                 font-size: 12px;
                 font-weight: 600;
-                background: rgba(255, 79, 154, 0.16);
-                color: #ff7eb6;
-                border: 1px solid rgba(255, 79, 154, 0.35);
+                background: rgba(237, 37, 83, 0.16);
+                color: #ff7a98;
+                border: 1px solid rgba(237, 37, 83, 0.38);
               }
-              h1 { margin: 12px 0 8px; font-size: 28px; line-height: 1.2; }
+              h1 { margin: 6px 0 0; font-size: 26px; line-height: 1.2; }
               p { margin: 0 0 20px; color: #b7b5c4; line-height: 1.55; font-size: 15px; }
               .actions { display: grid; gap: 10px; margin-bottom: 18px; }
               a.btn {
@@ -162,7 +183,7 @@ jobs:
                 transition: transform 0.12s ease, opacity 0.12s ease;
               }
               a.btn:hover { transform: translateY(-1px); opacity: 0.94; }
-              a.primary { background: #ff4f9a; color: #120810; }
+              a.primary { background: #ed2553; color: #ffffff; }
               a.secondary {
                 background: rgba(255, 255, 255, 0.06);
                 color: #f4f4f6;
@@ -183,8 +204,13 @@ jobs:
           </head>
           <body>
             <main>
-              <span class="badge">v${pkg.version} · Auto-Updating</span>
-              <h1>nHentai Page Badges</h1>
+              <div class="brand-header">
+                <img class="brand-icon" src="./icon.svg" alt="nHentai Page Badges logo" width="56" height="56" />
+                <div>
+                  <span class="badge">v${pkg.version} · Auto-Updating</span>
+                  <h1>nHentai Page Badges</h1>
+                </div>
+              </div>
               <p>${pkg.description}</p>
               <div class="actions">
                 <a class="btn primary" href="./install.user.js">
@@ -232,8 +258,12 @@ jobs:
           cp dist/install.user.js .
           cp dist/install.meta.js .
           cp dist/index.html .
+          cp dist/favicon.ico .
+          cp dist/favicon.svg .
+          cp dist/apple-touch-icon.png .
+          cp dist/icon.svg .
           cp dist/.nojekyll .
-          git add nhentai-page-badges.user.js nhentai-page-badges.meta.js install.user.js install.meta.js index.html .nojekyll
+          git add nhentai-page-badges.user.js nhentai-page-badges.meta.js install.user.js install.meta.js index.html favicon.ico favicon.svg apple-touch-icon.png icon.svg .nojekyll
           git commit -m "chore(dist): publish ${{ github.ref_name }}"
           git push origin HEAD:refs/heads/dist --force
 
