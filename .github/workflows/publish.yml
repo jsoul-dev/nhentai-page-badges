@@ -111,7 +111,7 @@ jobs:
           fs.copyFileSync('assets/brand/web-icons/favicon.ico', 'dist/favicon.ico');
           fs.copyFileSync('assets/brand/web-icons/favicon.svg', 'dist/favicon.svg');
           fs.copyFileSync('assets/brand/web-icons/apple-touch-icon.png', 'dist/apple-touch-icon.png');
-          fs.copyFileSync('assets/brand/variants/nhentai-page-badges-symbol-app-icon.svg', 'dist/icon.svg');
+          fs.copyFileSync('assets/brand/nhentai-page-badges-horizontal-dark.svg', 'dist/logo.svg');
 
           const html = `<!doctype html>
           <html lang="en">
@@ -145,20 +145,6 @@ jobs:
                 background: rgba(24, 22, 31, 0.88);
                 box-shadow: 0 20px 60px rgba(0, 0, 0, 0.45);
               }
-              .brand-header {
-                display: flex;
-                align-items: center;
-                gap: 16px;
-                margin-bottom: 12px;
-              }
-              .brand-icon {
-                width: 56px;
-                height: 56px;
-                border-radius: 13px;
-                border: 1px solid rgba(255, 255, 255, 0.14);
-                flex-shrink: 0;
-                box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
-              }
               .badge {
                 display: inline-block;
                 padding: 4px 10px;
@@ -169,7 +155,14 @@ jobs:
                 color: #ff7a98;
                 border: 1px solid rgba(237, 37, 83, 0.38);
               }
-              h1 { margin: 6px 0 0; font-size: 26px; line-height: 1.2; }
+              .brand-logo {
+                display: block;
+                width: 280px;
+                max-width: 100%;
+                height: auto;
+                margin: 16px 0 14px -6px;
+              }
+              h1 { margin: 12px 0 8px; font-size: 28px; line-height: 1.2; }
               p { margin: 0 0 20px; color: #b7b5c4; line-height: 1.55; font-size: 15px; }
               .actions { display: grid; gap: 10px; margin-bottom: 18px; }
               a.btn {
@@ -205,13 +198,8 @@ jobs:
           </head>
           <body>
             <main>
-              <div class="brand-header">
-                <img class="brand-icon" src="./icon.svg" alt="nHentai Page Badges logo" width="56" height="56" />
-                <div>
-                  <span class="badge">v${pkg.version} · Auto-Updating</span>
-                  <h1>nHentai Page Badges</h1>
-                </div>
-              </div>
+              <span class="badge">v${pkg.version} · Auto-Updating</span>
+              <img class="brand-logo" src="./logo.svg" alt="nHentai Page Badges" />
               <p>${pkg.description}</p>
               <div class="actions">
                 <a class="btn primary" href="./install.user.js">
@@ -262,9 +250,9 @@ jobs:
           cp dist/favicon.ico .
           cp dist/favicon.svg .
           cp dist/apple-touch-icon.png .
-          cp dist/icon.svg .
+          cp dist/logo.svg .
           cp dist/.nojekyll .
-          git add nhentai-page-badges.user.js nhentai-page-badges.meta.js install.user.js install.meta.js index.html favicon.ico favicon.svg apple-touch-icon.png icon.svg .nojekyll
+          git add nhentai-page-badges.user.js nhentai-page-badges.meta.js install.user.js install.meta.js index.html favicon.ico favicon.svg apple-touch-icon.png logo.svg .nojekyll
           git commit -m "chore(dist): publish ${{ github.ref_name }}"
           git push origin HEAD:refs/heads/dist --force
 
