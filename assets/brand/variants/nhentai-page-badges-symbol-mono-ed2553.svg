@@ -1,0 +1,9 @@
+<svg fill="#ed2553" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title"><title>nHentai Page Badges logo</title>
+  <title id="title">nHentai Page Badges logo</title>
+  <g id="symbol">
+    <!-- Custom geometric lowercase n (Obsidian Ink #18161F, 30u stems, 28u arch) -->
+    <path fill="#ed2553" d="M 24 101 H 42 A 6 6 0 0 1 48 107 V 117 C 55 104 66 99 81 99 C 110 99 134 123 134 155 V 225 A 6 6 0 0 1 128 231 H 110 A 6 6 0 0 1 104 225 V 155 A 28 28 0 0 0 48 155 V 225 A 6 6 0 0 1 42 231 H 24 A 6 6 0 0 1 18 225 V 107 A 6 6 0 0 1 24 101 Z"/>
+    <!-- Floating top-right P page-count badge pill (Crimson Badge #ED2553, true evenodd cutout) -->
+    <path fill="#ed2553" fill-rule="evenodd" d="M 150 25 H 214 A 24 24 0 0 1 238 49 V 93 A 24 24 0 0 1 214 117 H 150 A 24 24 0 0 1 126 93 V 49 A 24 24 0 0 1 150 25 Z M 156 39 H 188 A 22 22 0 0 1 188 83 H 172 V 103 H 156 Z M 172 53 H 186 A 8 8 0 0 1 186 69 H 172 Z"/>
+  </g>
+</svg>

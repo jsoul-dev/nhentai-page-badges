@@ -1,0 +1,59 @@
+{
+  "brand": "nHentai Page Badges",
+  "tagline": "Zero-overhead page-count badges for nHentai gallery cards",
+  "brief": "A lightweight TypeScript userscript (zero runtime deps, @grant none) that adds clean 123P page-count badges to nHentai gallery cards via passive extraction and cross-tab rate-limit protection.",
+  "adjectives": [
+    "crisp",
+    "passive",
+    "precise",
+    "native",
+    "distinctive"
+  ],
+  "criteria": "Success: unmistakable at 16 px in Violentmonkey/Tampermonkey and browser tabs, echoes nHentai's compact favicon DNA without copying its trademarked wings, works cleanly in dark mode, light mode, and one colour.",
+  "industry": "software",
+  "mockups": [
+    "readme",
+    "favicon-tab",
+    "app-icon",
+    "website",
+    "terminal",
+    "social"
+  ],
+  "nav": [
+    "Install",
+    "Features",
+    "GitHub"
+  ],
+  "brand_color": "#ED2553",
+  "tile_color": "#18161F",
+  "greyscale": false,
+  "final": true,
+  "designer": "Antigravity · logo-design-skill",
+  "round": 2,
+  "concepts": [
+    {
+      "name": "n + P Badge",
+      "symbol": "nhentai-page-badges-symbol-color.svg",
+      "lockup": "nhentai-page-badges-horizontal-color.svg",
+      "stacked": "nhentai-page-badges-stacked-color.svg",
+      "avatar": "variants/nhentai-page-badges-symbol-app-icon.svg",
+      "symbol_on_tile": "nhentai-page-badges-symbol-small-dark.svg",
+      "symbol_on_dark": "nhentai-page-badges-symbol-dark.svg",
+      "lockup_on_dark": "nhentai-page-badges-horizontal-dark.svg",
+      "stacked_on_dark": "nhentai-page-badges-stacked-dark.svg",
+      "idea": "Mirrors nHentai's compact favicon layout: a bold custom geometric lowercase n bottom-left paired with a floating crimson P page-count badge pill in the top-right slot.",
+      "rationale": [
+        "Echoes nHentai's diagonal bottom-left / top-right favicon silhouette while staying 100% independent of its trademarked wings",
+        "True fill-rule=\"evenodd\" cutout on the P pill ensures clean one-colour, reversed, and dark-mode rendering with zero fake white knockouts",
+        "Includes a dedicated 16–24 px optical small-size cut (bolder stems, wider P counter) and irradiation-thinned dark-mode master",
+        "100% outlined custom geometric sans wordmark — zero font dependencies and 99–100/100 svg_audit scores across every master"
+      ]
+    }
+  ],
+  "recommendation": "n + P Badge — ready for production across Violentmonkey/Tampermonkey @icon, GitHub README, Sleazy Fork, and GitHub Pages.",
+  "next_steps": [
+    "Review presentation board & mockups",
+    "Commit brand kit and integrate @icon, README banner, and GitHub Pages favicon",
+    "Publish next release tag to propagate icons to GitHub Pages and Sleazy Fork"
+  ]
+}

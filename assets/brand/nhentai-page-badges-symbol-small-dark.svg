@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">nHentai Page Badges small-size logo (dark background)</title>
+  <g id="symbol">
+    <!-- Small-size optical cut (16-24 px, dark bg): Pure Paper n + Crimson P badge -->
+    <path fill="#F4F4F6" d="M 20 100 H 40 A 6 6 0 0 1 46 106 V 116 C 53 103 65 98 80 98 C 111 98 136 123 136 156 V 230 A 6 6 0 0 1 130 236 H 110 A 6 6 0 0 1 104 230 V 156 A 29 29 0 0 0 46 156 V 230 A 6 6 0 0 1 40 236 H 20 A 6 6 0 0 1 14 230 V 106 A 6 6 0 0 1 20 100 Z"/>
+    <path fill="#ED2553" fill-rule="evenodd" d="M 142 18 H 218 A 24 24 0 0 1 242 42 V 96 A 24 24 0 0 1 218 120 H 142 A 24 24 0 0 1 118 96 V 42 A 24 24 0 0 1 142 18 Z M 149 32 H 188 A 26 26 0 0 1 188 84 H 168 V 106 H 149 Z M 168 48 H 186 A 10 10 0 0 1 186 68 H 168 Z"/>
+  </g>
+</svg>
