@@ -11,7 +11,6 @@
     <a href="https://sleazyfork.org/en/scripts/614001-nhentai-page-badges"><img alt="Version" src="https://img.shields.io/badge/version-5.0.1-ed2553?style=flat-square" /></a>
     <a href="https://sleazyfork.org/en/scripts/614001-nhentai-page-badges"><img alt="Sleazy Fork" src="https://img.shields.io/badge/Sleazy%20Fork-recommended-670000?style=flat-square" /></a>
     <a href="https://jsoul-dev.github.io/nhentai-page-badges/"><img alt="GitHub Pages" src="https://img.shields.io/badge/GitHub%20Pages-direct%20install-2563eb?style=flat-square" /></a>
-    <a href="https://github.com/jsoul-dev/nhentai-page-badges/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/jsoul-dev/nhentai-page-badges/actions/workflows/ci.yml/badge.svg" /></a>
     <a href="https://github.com/jsoul-dev/nhentai-page-badges/blob/main/LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-10b981?style=flat-square" /></a>
   </p>
 
