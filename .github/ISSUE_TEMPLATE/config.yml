@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Direct Install (GitHub dist branch)
+    url: https://raw.githubusercontent.com/jsoul-dev/nhentai-page-badges/dist/nhentai-page-badges.user.js
+    about: Install or update nHentai Page Badges directly from the published dist branch

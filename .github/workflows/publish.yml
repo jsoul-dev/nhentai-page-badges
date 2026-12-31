@@ -1,0 +1,56 @@
+name: Publish
+
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Run unit tests
+        run: npm test
+
+      - name: Type-check & Build
+        run: npm run build
+
+      - name: Publish dist branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin dist || true
+          git checkout --orphan dist-tmp
+          git rm -rf . > /dev/null 2>&1 || true
+          cp dist/nhentai-page-badges.user.js .
+          cp dist/nhentai-page-badges.meta.js .
+          git add nhentai-page-badges.user.js nhentai-page-badges.meta.js
+          git commit -m "chore(dist): publish ${{ github.ref_name }}"
+          git push origin HEAD:refs/heads/dist --force
+
+      - name: Create GitHub Release
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release create "${GITHUB_REF_NAME}" \
+            dist/nhentai-page-badges.user.js \
+            dist/nhentai-page-badges.meta.js \
+            --title "nHentai Page Badges ${GITHUB_REF_NAME}" \
+            --generate-notes
