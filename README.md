@@ -31,7 +31,7 @@ Built specifically for nHentai's SvelteKit + `/api/v2/` frontend — **zero runt
 ## Features
 
 - **Zero-Request Passive Extraction**: Captures gallery page counts from nHentai's own `/api/v2/*` responses, SvelteKit `/__data.json` (`devalue` flat-pool) payloads, and `<script data-sveltekit-fetched>` SSR tags without sending additional API calls.
-- **Svelte 5 Hydration Safe**: Runs passive capture immediately at `document-start`, but defers inserting badges into `.gallery` cards until Svelte 5 hydration finishes — preventing `hydration_mismatch` warnings and working cleanly alongside other scripts like `nHentai Helper`.
+- **Svelte 5 Hydration Safe**: Runs passive capture immediately at `document-start`, but defers inserting badges into `.gallery` cards until Svelte 5 hydration finishes — preventing `hydration_mismatch` warnings and working cleanly alongside other scripts like [nHentai Helper](https://gitlab.com/Tsuk1ko/nhentai-helper).
 - **Cross-Tab Persistent Cache**: Stores up to 2,000 gallery page counts in `localStorage` for 14 days, merges concurrent writes across tabs without clobbering, and syncs live via `storage` events (preserves v4.0/v4.1 cache keys).
 - **Cross-Tab Rate-Limit Protection**: Coordinates any fallback route fetch across all open nHentai tabs using a shared conservative budget, passive `429`/`403` backoff detection, exponential backoff, full `Retry-After` (seconds + HTTP-date) support, and background-tab visibility gating.
 - **Event-Driven SPA Support**: Tracks SvelteKit client-side navigation via `popstate`, the Chromium Navigation API (`navigatesuccess`), and DOM mutations — no background `setInterval` polling.
@@ -115,6 +115,10 @@ npm run format
 ```
 
 ---
+
+## Credits
+
+- Thanks to [Tsuk1ko](https://gitlab.com/Tsuk1ko) for [nHentai Helper](https://gitlab.com/Tsuk1ko/nhentai-helper) and the `#svelte-announcer` SvelteKit hydration-readiness pattern that keeps both userscripts running cleanly side-by-side without hydration mismatches.
 
 ## Contributing
 
