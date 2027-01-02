@@ -11,7 +11,7 @@ A compact usage guide for the **nHentai Page Badges** brand mark (`n + P Badge`)
   - **Symbol**: `nhentai-page-badges-symbol-color.svg` (light bg) · `nhentai-page-badges-symbol-dark.svg` (dark bg, irradiation-thinned `n`)
   - **Small-size cut (16–24 px)**: `nhentai-page-badges-symbol-small.svg` · `nhentai-page-badges-symbol-small-dark.svg` (bolder stems, wider `P` counter)
   - **App / Userscript Icon Tile**: `variants/nhentai-page-badges-symbol-app-icon.svg` (dark `#18161F` rounded tile, safe on both light and dark UIs)
-  - **Horizontal Lockup (primary)**: `nhentai-page-badges-horizontal-color.svg` · `-dark.svg`
+  - **Horizontal Lockup (primary)**: `nhentai-page-badges-horizontal-color.svg` · `-dark.svg` · `-adaptive.svg` (auto-adapting via `@media (prefers-color-scheme: dark)` for `<img>`-only embeds like Greasy/Sleazy Fork)
   - **Stacked Lockup**: `nhentai-page-badges-stacked-color.svg` · `-dark.svg`
   - **Wordmark Only**: `nhentai-page-badges-wordmark-color.svg` · `-dark.svg`
   - **One-Colour Variants**: `variants/*-black.svg`, `*-white.svg`, `*-mono-ed2553.svg`

@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./brand/nhentai-page-badges-horizontal-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./brand/nhentai-page-badges-horizontal-color.svg" />
-    <img alt="nHentai Page Badges" src="./brand/nhentai-page-badges-horizontal-color.svg" width="380" />
+    <img alt="nHentai Page Badges" src="./brand/nhentai-page-badges-horizontal-adaptive.svg" width="380" />
   </picture>
 
   <p><strong>Clean page-count badges (<code>123P</code>) for nHentai gallery cards — passive, hydration-safe, and rate-limit aware.</strong></p>
